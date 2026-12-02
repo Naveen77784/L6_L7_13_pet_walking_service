@@ -10,9 +10,9 @@ A set of property-based fuzz tests targeting pet walk schedule tokens, pace-per-
 
 | File | Description |
 |------|-------------|
-| `processor.py` | The module under test (buggy starter code) |
-| `test_processor.py` | Starter test file to complete using Hypothesis |
+| `processor.py` | Hardened pet walking schedule, pace, and temperament validation functions |
+| `test_processor.py` | Hypothesis property-based tests for valid and invalid inputs |
 
-Keep all your Lab 7 work in this `LAB7` folder.
+Keep all your Lab 7 work in this `Lab 7` folder.
 
 Refer to the lab handout for instructions.
